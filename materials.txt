@@ -8,3 +8,6 @@ weathered_brown_planks_diff.jpg: https://dl.polyhaven.org/file/ph-assets/Texture
 brown_mud_dry_nor_gl.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_nor_gl_1k.jpg
 bark_brown_02_nor_gl.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_nor_gl_1k.jpg
 mossy_rock_nor_gl.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_rock/mossy_rock_nor_gl_1k.jpg
+brown_mud_dry_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_dry/brown_mud_dry_diff_2k.jpg
+brown_mud_dry_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_dry/brown_mud_dry_nor_gl_2k.jpg
+brown_mud_dry_disp_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_dry/brown_mud_dry_disp_2k.jpg
