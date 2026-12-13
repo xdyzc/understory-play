@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#13201c" />
+    <title>UNDERSTORY · 林间速降</title>
+    <link rel="icon" href="./mark.svg" />
+    <script type="module" crossorigin src="./assets/index-BD-1pOc7.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/physics-CBR0zTtM.js">
+    <link rel="modulepreload" crossorigin href="./assets/engine-8vOxlI_K.js">
+    <link rel="modulepreload" crossorigin href="./assets/view-CM24ZCX4.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Dig-REuc.css">
+  </head>
+  <body data-mode="loading">
+    <canvas id="trail" aria-label="第一人称山地车速降赛道"></canvas>
+    <div id="shade"></div>
+    <div id="loading">
+      <img src="./mark.svg" alt="" /><strong>UNDERSTORY</strong><span id="status">正在载入林道</span>
+    </div>
+    <header id="top">
+      <div class="identity"><img src="./mark.svg" alt="" />林间速降</div>
+      <nav>
+        <span id="device"><i data-lucide="keyboard"></i> 键盘</span>
+        <button id="sound" data-action="sound" title="静音" aria-label="静音">
+          <i data-lucide="volume-2"></i>
+        </button>
+        <button id="gear" data-action="options" title="设置" aria-label="设置">
+          <i data-lucide="settings"></i>
+        </button>
+        <button id="full" data-action="full" title="全屏" aria-label="全屏">
+          <i data-lucide="maximize"></i>
+        </button>
+      </nav>
+    </header>
+    <main id="home" class="stage">
+      <div class="eyebrow"><b></b> 山地车计时赛</div>
+      <h1>UNDERSTORY</h1>
+      <div class="stats">
+        <span><i data-lucide="route"></i>900 <small>m</small></span
+        ><em></em><span><i data-lucide="mountain-snow"></i>203 <small>m 落差</small></span
+        ><em></em><span><i data-lucide="signal"></i><small>中级</small></span
+        ><em></em><span id="conditions"></span>
+      </div>
+      <button class="primary" id="start" data-action="start">
+        <span class="startIcon"><i data-lucide="play"></i></span><strong>开始骑行</strong
+        ><i data-lucide="chevrons-right"></i>
+      </button>
+      <div class="record"><i data-lucide="trophy"></i>个人最佳 <b id="best">--:--.---</b></div>
+    </main>
+    <div id="hud">
+      <div id="fps" hidden aria-label="帧数"><b>--</b> FPS</div>
+      <canvas id="minimap" width="360" height="360" hidden role="img" aria-label="赛道小地图"></canvas>
+      <div id="charge" hidden aria-label="起跳蓄力"><b></b></div>
+      <div class="clock">
+        <i data-lucide="timer"></i><span id="clock">00:00.000</span><small id="penalty"></small>
+      </div>
+      <div class="progress">
+        <div><span id="place">林间小径</span><span id="distance">0 / 900 m</span></div>
+        <div id="bar"><b></b></div>
+      </div>
+      <div class="speed"><b id="speed">0</b> KM/H</div>
+      <button id="pause" data-action="pause" title="暂停" aria-label="暂停">
+        <i data-lucide="pause"></i>
+      </button>
+    </div>
+    <div id="notice" role="status"></div>
+    <div id="count"></div>
+    <section id="menu" class="stage" hidden>
+      <div class="eyebrow"><b></b><span id="kicker"></span></div>
+      <h2 id="heading"></h2>
+      <div id="result"></div>
+      <div id="actions"></div>
+    </section>
+  </body>
+</html>
