@@ -1,0 +1,83 @@
+UNDERSTORY  /  山城速降
+重庆风貌参考
+
+这是一条为自行车速降设计的原创线路。赛道里程由游戏决定，地标之间的距离、方位、高差与建筑比例都做过调整。下列页面中的照片用于观察建筑、材质和街道层次。游戏没有内嵌这些照片，游玩无需联网。表面材质清单见 city-materials.txt。
+
+云顶出发　0–160 m
+
+朝天门　将四座塔楼、弧面玻璃连廊和后排帆形高楼组成天台右侧的轮廓。
+https://www.cmct.cn/cqwanqiao
+https://www.westchinago.com/chongqing-chaotianmen-port
+
+长江索道　两条悬链形轨迹以抛物线近似。红色车厢沿同一曲线往返，车厢上方有三角吊架。
+https://www.westchinago.com/chongqing-yangtze-river-cable-car
+
+李子坝　用住宅楼中部的站厅、挑出的支承和蓝白列车表现轨道与街区叠在一起的关系。
+https://commons.wikimedia.org/wiki/File:A_train_of_Chongqing_Rail_Transit_Line_2_coming_through_a_residential_building_at_Liziba.jpg
+
+老城迷巷及市井飞驰　160–600 m
+
+十八梯　石砌栏墙贴着高低错落的旧铺面。灰瓦、木格门窗、挑檐、树冠和竖匾与阶梯相互遮挡。
+https://dp.pconline.com.cn/photo/5207407_8.html
+
+悬城极限　600–900 m
+
+戴家巷崖壁步道　岩壁上的垂藤、贴崖步道与下层沿江公路。
+https://in.trip.com/moments/detail/chongqing-158-141199899
+
+山城巷　临空木栏杆与成串的红黄灯笼。
+https://www.trip.com/moments/detail/chongqing-158-120146409/
+
+滨江冲刺　900–1,080 m
+
+洪崖洞　分层堆叠的传统楼阁、深色木构和灯光，与江对面的现代城区同框。
+https://commons.wikimedia.org/wiki/File:Hongya_Cave_20180520.jpg
+
+千厮门嘉陵江大桥　白色梭形塔身、扇形索面、橙红色双层钢桁架和江上的客轮。
+https://commons.wikimedia.org/wiki/File:Qiansimen_Jialing_River_Bridge_2020-08-13.jpg
+
+城市建筑与地标
+
+渝中半岛　从江面对照帆形高楼与玻璃连廊的前后位置。用转角、逐层退台、楼顶空洞、设备层和楼高变化组织沿岸轮廓。
+https://m.winshang.com/news716866.html
+
+重庆国泰艺术中心　穿出单轨下方后望向弯道外侧。红色与炭黑色梁端交错悬挑，下部为通高玻璃门厅。
+https://www.sohu.com/a/560488132_393023
+
+解放碑　市井飞驰赛段的木跳台与广场公路正对钟楼。参考石质八角碑身、竖向金字、方形钟面、穹顶和风向标。
+https://www.ichongqing.info/attraction/jiefangbei-pedestrian-street/
+https://tw.trip.com/moments/detail/chongqing-158-127878276/
+
+重庆大剧院　参考 gmp 项目照片，将层叠的浅绿色折面玻璃外壳、舞台塔和临水平台放在滨江弯道对岸。
+https://www.gmp.de/en/projects/472/chongqing-grand-theater
+
+木板弯与沿线街区
+
+弹子石老街影像　观察生活服务门面、沿街货摊和棚伞的疏密。把洗衣、理发、修车等日常服务留给居民巷，南门菜市单独布置摊位与顶棚。
+https://dp.pconline.com.cn/dphoto/list_3235250.html
+
+鹅岭二厂　参考旧工业建筑、钢窗与壁画并置的方式。印厂里的索道、飞鸟、印刷套色和两江大桥图案为游戏原创绘制。
+https://www.sohu.com/a/523459113_289742
+https://www.jzcit.edu.cn/2025/0604/c67a21206/page.htm
+
+沿街招牌、远山与江面船只
+
+小面店与老火锅门头　观察主店名和小字的比例、手写招牌的笔画、灯箱底色与铺面之间的关系。
+https://chuka.tokyo/zgtandian32
+https://city.cri.cn/20180718/d3a8d3b4-88e8-c165-bb59-dd5fac4a3cc7.html
+
+南山　观察山脊、江雾和高楼之间的远近关系。
+https://www.ichongqing.info/attraction/nanshan-mountain/
+
+重庆轮渡与两江游船　参考蓝白渡轮的敞开式上层甲板、玻璃游船的层叠舱室及夜航楼船的屋檐灯带。
+https://you.ctrip.com/sight/chongqing158/118732016.html
+https://www.sohu.com/a/487536893_100233928
+https://www.youting.com/package/1240
+https://www.sohu.com/picture/719880169
+
+长江货运　观察长船身、货舱与驾驶楼的相对位置。
+https://cjjjd.ndrc.gov.cn/gongzuodongtai/yanjiangyaowen/chongqing/202111/t20211102_1303045.htm
+
+店招采用 Ma Shan Zheng、Zhi Mang Xing、ZCOOL QingKe HuangYou、ZCOOL KuaiLe 与 ZCOOL XiaoWei 的本地字体子集。各字体的授权与版权信息随同名字体保存在对应的 -OFL.txt 文件中。
+
+长江影剧院、码头候船厅、沿途商铺和船只均按游戏场景创作。船型、船名与航线不代表实际运营信息。弯墙设置和飞跃路线仅用于游戏。

@@ -6,20 +6,20 @@
     <meta name="theme-color" content="#13201c" />
     <title>UNDERSTORY · 林间速降</title>
     <link rel="icon" href="./mark.svg" />
-    <script type="module" crossorigin src="./assets/index-DXxJjBFJ.js"></script>
+    <script type="module" crossorigin src="./assets/index-STdXgXYK.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/physics-CBR0zTtM.js">
-    <link rel="modulepreload" crossorigin href="./assets/engine-dai_Uo_Q.js">
-    <link rel="modulepreload" crossorigin href="./assets/view-EoiGHTRo.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Dig-REuc.css">
+    <link rel="modulepreload" crossorigin href="./assets/engine-Bq0tdgZu.js">
+    <link rel="modulepreload" crossorigin href="./assets/view-BXSsEtns.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DZKyPY_w.css">
   </head>
   <body data-mode="loading">
     <canvas id="trail" aria-label="第一人称山地车速降赛道"></canvas>
     <div id="shade"></div>
     <div id="loading">
-      <img src="./mark.svg" alt="" /><strong>UNDERSTORY</strong><span id="status">正在载入林道</span>
+      <img src="./mark.svg" alt="" /><strong>UNDERSTORY</strong><span id="status">正在载入赛道</span>
     </div>
     <header id="top">
-      <div class="identity"><img src="./mark.svg" alt="" />林间速降</div>
+      <div class="identity"><img src="./mark.svg" alt="" /><span id="courseName">林间速降</span></div>
       <nav>
         <span id="device"><i data-lucide="keyboard"></i> 键盘</span>
         <button id="sound" data-action="sound" title="静音" aria-label="静音">
@@ -36,10 +36,15 @@
     <main id="home" class="stage">
       <div class="eyebrow"><b></b> 山地车计时赛</div>
       <h1>UNDERSTORY</h1>
+      <div id="courses" role="group" aria-label="选择赛道">
+        <button data-action="forest" aria-pressed="true"><b>01</b>林间速降</button>
+        <button data-action="city" aria-pressed="false"><b>02</b>山城速降</button>
+        <small>← → 切换赛道</small>
+      </div>
       <div class="stats">
-        <span><i data-lucide="route"></i>900 <small>m</small></span
-        ><em></em><span><i data-lucide="mountain-snow"></i>203 <small>m 落差</small></span
-        ><em></em><span><i data-lucide="signal"></i><small>中级</small></span
+        <span><i data-lucide="route"></i><b id="meters">900</b> <small>m</small></span
+        ><em></em><span><i data-lucide="mountain-snow"></i><b id="drop">203</b> <small>m 落差</small></span
+        ><em></em><span><i data-lucide="signal"></i><small id="difficulty">中级</small></span
         ><em></em><span id="conditions"></span>
       </div>
       <button class="primary" id="start" data-action="start">

@@ -1,0 +1,125 @@
+[
+  {
+    "name": "porter",
+    "bounds": [
+      -0.3276449739933014,
+      0.004000000189989805,
+      -0.5076718330383301,
+      0.3276449739933014,
+      1.7690000534057617,
+      0.15900108218193054
+    ],
+    "materials": [
+      "Resident",
+      "Cotton"
+    ],
+    "castShadow": true,
+    "skin": "pelvis/neck/spine/hips/shoulders",
+    "role": "mechanic",
+    "range": 0
+  },
+  {
+    "name": "passenger",
+    "bounds": [
+      -0.3276449739933014,
+      0.004000000189989805,
+      -0.5076718330383301,
+      0.3276449739933014,
+      1.7359999418258667,
+      0.15900108218193054
+    ],
+    "materials": [
+      "Resident",
+      "Cotton",
+      "Oak",
+      "Canvas"
+    ],
+    "castShadow": true,
+    "skin": "pelvis/neck/spine/hips/shoulders",
+    "role": "aunt",
+    "range": 0
+  },
+  {
+    "name": "seated",
+    "bounds": [
+      -0.3297434151172638,
+      0.004000000189989805,
+      -0.5540010929107666,
+      0.3297434151172638,
+      1.312999963760376,
+      0.14673635363578796
+    ],
+    "materials": [
+      "Resident",
+      "Cotton"
+    ],
+    "castShadow": true,
+    "skin": "pelvis/neck/spine/hips/shoulders",
+    "role": "reader",
+    "range": 0
+  },
+  {
+    "name": "camera",
+    "bounds": [
+      -0.3540000021457672,
+      0.004000000189989805,
+      -0.5989999771118164,
+      0.3540000021457672,
+      1.7359999418258667,
+      0.15900108218193054
+    ],
+    "materials": [
+      "Resident",
+      "Cotton",
+      "Rubber",
+      "Glass",
+      "Paint"
+    ],
+    "castShadow": true,
+    "skin": "pelvis/neck/spine/hips/shoulders",
+    "role": "press",
+    "range": 0
+  },
+  {
+    "name": "walker",
+    "bounds": [
+      -0.30880266427993774,
+      0.004000000189989805,
+      -0.25900107622146606,
+      0.30880266427993774,
+      1.7359999418258667,
+      0.15900108218193054
+    ],
+    "materials": [
+      "Resident",
+      "Cotton"
+    ],
+    "castShadow": true,
+    "skin": "pelvis/neck/spine/hips/shoulders",
+    "role": "walker",
+    "range": 1.84
+  },
+  {
+    "name": "freight",
+    "bounds": [
+      -0.34450000524520874,
+      0.0015382278943434358,
+      -0.5759999752044678,
+      0.34450000524520874,
+      1.156000018119812,
+      0.5799999833106995
+    ],
+    "materials": [
+      "Foundry",
+      "Steel",
+      "Rubber",
+      "Oak",
+      "Enamel",
+      "Paint"
+    ],
+    "castShadow": true,
+    "skin": null,
+    "role": null,
+    "range": 0
+  }
+]

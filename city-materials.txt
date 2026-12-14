@@ -1,0 +1,87 @@
+UNDERSTORY · 山城速降 / Urban surface material credits
+Original PBR maps by Poly Haven artists (CC0) https://polyhaven.com/license
+diff = base color, nor_gl = OpenGL normal, arm = ambient occlusion / roughness / metallic.
+Shared weathered wood: see materials.txt.
+
+https://polyhaven.com/a/brushed_concrete_04
+brushed_concrete_04_diff_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_04/brushed_concrete_04_diff_1k.jpg
+brushed_concrete_04_nor_gl_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_04/brushed_concrete_04_nor_gl_1k.jpg
+brushed_concrete_04_arm_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete_04/brushed_concrete_04_arm_1k.jpg
+brushed_concrete_04_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_04/brushed_concrete_04_diff_2k.jpg
+brushed_concrete_04_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_04/brushed_concrete_04_nor_gl_2k.jpg
+brushed_concrete_04_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete_04/brushed_concrete_04_arm_2k.jpg
+
+https://polyhaven.com/a/granite_tile_04
+granite_tile_04_diff_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_diff_1k.jpg
+granite_tile_04_nor_gl_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_nor_gl_1k.jpg
+granite_tile_04_arm_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_arm_1k.jpg
+granite_tile_04_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_diff_2k.jpg
+granite_tile_04_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_nor_gl_2k.jpg
+granite_tile_04_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_arm_2k.jpg
+
+https://polyhaven.com/a/worn_asphalt
+worn_asphalt_diff_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_diff_1k.jpg
+worn_asphalt_nor_gl_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_nor_gl_1k.jpg
+worn_asphalt_arm_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_arm_1k.jpg
+worn_asphalt_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_diff_2k.jpg
+worn_asphalt_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_nor_gl_2k.jpg
+worn_asphalt_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_arm_2k.jpg
+
+https://polyhaven.com/a/blue_plaster_weathered
+blue_plaster_weathered_diff_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_diff_1k.jpg
+blue_plaster_weathered_nor_gl_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_1k.jpg
+blue_plaster_weathered_arm_1k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_arm_1k.jpg
+blue_plaster_weathered_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_weathered/blue_plaster_weathered_diff_2k.jpg
+blue_plaster_weathered_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_2k.jpg
+blue_plaster_weathered_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_weathered/blue_plaster_weathered_arm_2k.jpg
+
+Cliff and roof district. Poly Haven, CC0. Full resolution sources, downsampled at load for lower settings.
+
+https://polyhaven.com/a/rough_plaster_broken
+rough_plaster_broken_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_plaster_broken/rough_plaster_broken_diff_2k.jpg
+rough_plaster_broken_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_plaster_broken/rough_plaster_broken_nor_gl_2k.jpg
+rough_plaster_broken_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_plaster_broken/rough_plaster_broken_arm_2k.jpg
+
+https://polyhaven.com/a/rustic_stone_wall
+rustic_stone_wall_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_diff_2k.jpg
+rustic_stone_wall_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_nor_gl_2k.jpg
+rustic_stone_wall_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rustic_stone_wall/rustic_stone_wall_arm_2k.jpg
+
+https://polyhaven.com/a/rock_face_02
+rock_face_02_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_02/rock_face_02_arm_2k.jpg
+rock_face_02_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_02/rock_face_02_diff_2k.jpg
+rock_face_02_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/rock_face_02/rock_face_02_nor_gl_2k.jpg
+rock_face_02.bin: https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_02/rock_face_02.bin
+
+https://polyhaven.com/a/rock_face_04
+rock_face_04_diff_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_04/rock_face_04_diff_2k.jpg
+rock_face_04_nor_gl_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_04/rock_face_04_nor_gl_2k.jpg
+rock_face_04_arm_2k.jpg: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_04/rock_face_04_arm_2k.jpg
+
+
+Opening rooftop neighbourhood / 天台人家
+terrace-wear.png, terrace-rooms.png — original AI-generated surface studies and interior backdrops made for this project with OpenAI ImageGen. No external image service is used at runtime.
+Street notices, signs, door couplets and patterned textiles are procedurally drawn in src/terracePrint.ts. Geometry and motion are generated in the game.
+江岸归途 · 1.7.0
+轮渡站、临江民居、船埠、停泊船、终点门架、店铺陈设和招贴均为本项目制作。
+port-life.bin 和 port-life.json 由 tools/export-port.ts 从本项目角色与器物网格导出。
+port-light.bin 由 tools/bake-quay.ts 基于本项目街区三角网格离线烘焙。
+以下三组 2048 × 2048 PBR 材质来自 Poly Haven，许可为 CC0 1.0
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/weathered_brown_planks
+https://polyhaven.com/a/rusty_metal_02
+https://polyhaven.com/a/corrugated_iron
+每组包含颜色、OpenGL 法线、遮蔽粗糙度金属度合并通道和高度。原始文件地址如下
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_arm_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_disp_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_diff_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_nor_gl_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_arm_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_disp_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron/corrugated_iron_diff_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron/corrugated_iron_nor_gl_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron/corrugated_iron_arm_2k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/corrugated_iron/corrugated_iron_disp_2k.jpg
